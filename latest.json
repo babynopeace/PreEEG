@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.04",
-    "tag_name":  "v1.0.04",
-    "title":  "PreEEG v1.0.04",
-    "notes":  "PreEEG v1.0.04 正式发布版（绿色便携免安装，解压双击 PreEEG.exe 即可使用，无需安装 Python）。\n\n### v1.0.04 更新内容\n- 彻底禁止批处理与 ICA 运行期间弹出任何 MATLAB / EEGLAB 窗口（消除 Press button to interrupt runica() 等所有后台弹窗，实现全静默无打扰计算）\n- 包含 v1.0.03 零限流三层自动更新通道与 EEGLAB 缺失插件一键自动下载安装功能\n\n### 访问口令获取方式\n- 关注小红书账号 **「阿健想要脑子」**（小红书号：4293995995）并加入 **「大脑俱乐部」** 群聊，在群公告中查看最新访问口令。\n\n### 运行依赖（EEGLAB 官方下载）\n- 需本机安装 MATLAB（R2021a+）与 EEGLAB（2021.0+）：\n  - EEGLAB 官方下载页：https://sccn.ucsd.edu/eeglab/download.php\n  - EEGLAB GitHub 官方发布页：https://github.com/sccn/eeglab/releases\n\n\u003e 版权声明：Copyright © 2026 babynopeace (PreEEG). All Rights Reserved. 本软件为闭源专有软件，未经书面授权禁止反编译、二次开发或再分发。",
+    "version":  "1.0.05",
+    "tag_name":  "v1.0.05",
+    "title":  "PreEEG v1.0.05",
+    "notes":  "PreEEG v1.0.05 正式发布版（绿色便携免安装，解压双击 PreEEG.exe 即可使用，无需安装 Python）。\n\n### v1.0.05 更新内容\n- **修复应用内自动更新重启后仍是老版本的问题**：修复 Windows 后台更新进程启动标志冲突导致替换脚本静默退出的缺陷，并新增文件占用自动重试、失败弹窗提示与更新日志（%TEMP%\\PreEEG_update\\update.log）\n- **严格保护用户授权与配置**：更新替换程序文件时自动保留 .preeeg_state（激活状态与设置）及 presets 自定义预设，同时清理便携 ZIP 中的临时状态目录\n- 包含 v1.0.04 批处理/ICA 全静默无 MATLAB 弹窗、零限流三层更新通道与 EEGLAB 插件一键自动下载功能\n\n\u003e 提示：因旧版本（v1.0.04 及之前）内置的是旧版更新脚本，本次升级建议先从下方附件手动下载一次 PreEEG_v1.0.05_Win64_Portable.zip 解压覆盖；从 **v1.0.05 起** 即可稳定使用应用内一键自动热更新。\n\n### 访问口令获取方式\n- 关注小红书账号 **「阿健想要脑子」**（小红书号：4293995995）并加入 **「大脑俱乐部」** 群聊，在群公告中查看最新访问口令。\n\n### 运行依赖（EEGLAB 官方下载）\n- 需本机安装 MATLAB（R2021a+）与 EEGLAB（2021.0+）：\n  - EEGLAB 官方下载页：https://sccn.ucsd.edu/eeglab/download.php\n  - EEGLAB GitHub 官方发布页：https://github.com/sccn/eeglab/releases\n\n\u003e 版权声明：Copyright © 2026 babynopeace (PreEEG). All Rights Reserved. 本软件为闭源专有软件，未经书面授权禁止反编译、二次开发或再分发。",
     "published_at":  "2026-12-16",
-    "html_url":  "https://github.com/babynopeace/PreEEG/releases/tag/v1.0.04",
-    "asset_name":  "PreEEG_v1.0.04_Win64_Portable.zip",
-    "asset_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.0.04/PreEEG_v1.0.04_Win64_Portable.zip",
-    "asset_size":  105108279,
-    "sha256_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.0.04/PreEEG_v1.0.04_Win64_Portable.zip.sha256"
+    "html_url":  "https://github.com/babynopeace/PreEEG/releases/tag/v1.0.05",
+    "asset_name":  "PreEEG_v1.0.05_Win64_Portable.zip",
+    "asset_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.0.05/PreEEG_v1.0.05_Win64_Portable.zip",
+    "asset_size":  105112044,
+    "sha256_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.0.05/PreEEG_v1.0.05_Win64_Portable.zip.sha256"
 }

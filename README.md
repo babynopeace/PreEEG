@@ -1,4 +1,4 @@
-# PreEEG v1.0.04
+# PreEEG v1.0.05
 
 > 面向科研与临床脑电团队的 **Windows 桌面端脑电批处理、可视化与质控软件**  
 > 底层严格调用学术界权威 **MATLAB + EEGLAB** 引擎 · 零 Python 环境依赖 · 解压即用
@@ -19,7 +19,7 @@
 
 ## 获取方式与访问口令
 
-1. **下载 PreEEG**：前往本仓库右侧 [**Releases**](https://github.com/babynopeace/PreEEG/releases) 页面下载最新绿色便携包 `PreEEG_v1.0.04_Win64_Portable.zip`；
+1. **下载 PreEEG**：前往本仓库右侧 [**Releases**](https://github.com/babynopeace/PreEEG/releases) 页面下载最新绿色便携包 `PreEEG_v1.0.05_Win64_Portable.zip`；
 2. **准备 EEGLAB（如尚未安装）**：本软件需调用本机 MATLAB（R2021a+）与 EEGLAB（2021.0+），可前往以下官方渠道免费下载 EEGLAB：
    - **EEGLAB 官方下载页**：https://sccn.ucsd.edu/eeglab/download.php
    - **EEGLAB GitHub 官方发布页（推荐直下）**：https://github.com/sccn/eeglab/releases
@@ -71,7 +71,7 @@
 
 本软件为**绿色便携免安装版**，解压即用：
 
-1. 将交付压缩包 `PreEEG_v1.0.04_Win64_Portable.zip` 解压至任意无特殊符号的目录（如 `D:\PreEEG\`）；
+1. 将交付压缩包 `PreEEG_v1.0.05_Win64_Portable.zip` 解压至任意无特殊符号的目录（如 `D:\PreEEG\`）；
 2. 双击目录内的 **`PreEEG.exe`** 启动软件；
 3. 配套真实示例数据集位于同级目录的 **`examples\`** 文件夹中，可直接用于快速体验。
 
