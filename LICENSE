@@ -1,0 +1,25 @@
+PreEEG Proprietary Software License (All Rights Reserved)
+Copyright (c) 2026 babynopeace (PreEEG). All Rights Reserved.
+
+1. Ownership & Intellectual Property
+   PreEEG (including all executable binaries, compiled modules, user interface designs,
+   icons, documentation, and bundled engine components) is proprietary software owned
+   exclusively by the copyright holder.
+
+2. Permitted Use
+   End users are granted a limited, non-exclusive, non-transferable right to download
+   and run the official PreEEG executable releases for scientific research and personal
+   or institutional EEG data preprocessing.
+
+3. Restrictions
+   Without prior written authorization from the copyright holder, you may NOT:
+   - Decompile, disassemble, reverse engineer, or attempt to extract source code from
+     any executable, bytecode, or P-code component of PreEEG;
+   - Modify, adapt, create derivative works from, or conduct secondary development
+     based on PreEEG;
+   - Redistribute, resell, sublicense, or repackage PreEEG as your own software or service.
+
+4. Third-Party Components & Example Datasets
+   Bundled open-source runtime libraries and public example EEG datasets located in
+   the `examples/` directory remain subject to their respective original licenses and
+   citations as documented in README.md.
