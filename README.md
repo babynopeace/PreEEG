@@ -19,11 +19,18 @@
 
 ## 获取方式与访问口令
 
-1. 前往本仓库右侧 [**Releases**](https://github.com/babynopeace/PreEEG/releases) 页面下载最新绿色便携包 `PreEEG_v1.0.02_Win64_Portable.zip`；
-2. 解压至任意无特殊符号的目录（如 `D:\PreEEG\`），双击 **`PreEEG.exe`** 启动；
-3. **首次在本机启动需输入官方交流群公告中的「访问口令」以解锁全部功能**（验证通过后本机自动记住授权状态，后续启动无需重复输入）；
-   - **口令获取方式**：关注小红书官方账号并加入 **PreEEG 脑电科研交流群**，在群公告中查看最新访问口令；
+1. **下载 PreEEG**：前往本仓库右侧 [**Releases**](https://github.com/babynopeace/PreEEG/releases) 页面下载最新绿色便携包 `PreEEG_v1.0.02_Win64_Portable.zip`；
+2. **准备 EEGLAB（如尚未安装）**：本软件需调用本机 MATLAB（R2021a+）与 EEGLAB（2021.0+），可前往以下官方渠道免费下载 EEGLAB：
+   - **EEGLAB 官方下载页**：https://sccn.ucsd.edu/eeglab/download.php
+   - **EEGLAB GitHub 官方发布页（推荐直下）**：https://github.com/sccn/eeglab/releases
+3. **解压并解锁启动**：解压至任意无特殊符号的目录（如 `D:\PreEEG\`），双击 **`PreEEG.exe`** 启动；
+4. **获取访问口令**：首次在本机启动需输入群公告中的访问口令（验证通过后本机自动记住授权状态，无需每次重复输入）：
+   - **口令获取方式**：关注小红书账号 **「阿健想要脑子」**（小红书号：`4293995995`）并加入 **「大脑俱乐部」** 群聊，在群公告中查看最新访问口令；
    - **内含真实示例数据**：解压目录 `examples\` 中已附带 5 被试批量数据、7 种主流格式示例及已含 ICA 的 `.set` 文件，解锁后即可立即体验。
+
+<p align="center">
+  <img src="docs/screenshots/xiaohongshu_card.jpg" alt="小红书名片 - 阿健想要脑子" width="280" />
+</p>
 
 ---
 
@@ -51,7 +58,7 @@
 | :--- | :--- | :--- | :--- |
 | **操作系统** | Windows 10 (64 位) | Windows 10 / 11 (64 位) | 仅支持 64 位系统 |
 | **MATLAB** | **R2021a** | R2022b – R2025a | 需支持 `-batch` 命令行模式与 `jsonencode(..., 'PrettyPrint', true)` |
-| **EEGLAB** | **2021.0** | 2024.0 / 2025.0 | 解压后置于本机任意英文路径即可 |
+| **EEGLAB** | **2021.0** | 2024.0 / 2025.0 | [官网下载](https://sccn.ucsd.edu/eeglab/download.php) · [GitHub Releases](https://github.com/sccn/eeglab/releases)（解压至英文路径即可） |
 | **EEGLAB 核心插件** | `biosig`、`firfilt`、`clean_rawdata`、`ICLabel` | EEGLAB Plugin Manager 安装最新版 | 覆盖导入、滤波、ASR 坏道修复与 ICA 自动分类 |
 | **EEGLAB 可选插件** | `bva-io` / `neuroscanio` / `xdfimport` | 按实际数据格式按需安装 | 分别用于 BrainVision `.vhdr`、Neuroscan `.cnt`、LSL `.xdf` |
 | **硬件建议** | 8 GB RAM / 4 核 CPU | 16–32 GB RAM / 8 核及以上 CPU | 并行批处理时建议按每 Worker 4–6 GB 内存分配 |
