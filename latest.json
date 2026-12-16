@@ -1,0 +1,12 @@
+{
+    "version":  "1.0.03",
+    "tag_name":  "v1.0.03",
+    "title":  "PreEEG v1.0.03",
+    "notes":  "PreEEG v1.0.03 正式发布版（绿色便携免安装，解压双击 PreEEG.exe 即可使用，无需安装 Python）。\n\n### v1.0.03 更新内容\n- 彻底修复部分校园网/共享 IP 环境下点击「检查更新」提示 GitHub API 访问频率受限 的问题（升级为静态清单 + 网页重定向零限流三层更新通道）\n- 新增 EEGLAB 缺失插件一键自动下载与安装功能（必需核心插件强制必装，选装多格式插件默认勾选，免手动开 MATLAB 安装）\n- 口令解锁弹窗内嵌「阿健想要脑子」小红书名片二维码，支持扫码进「大脑俱乐部」群聊获取访问口令\n\n### 访问口令获取方式\n- 关注小红书账号 **「阿健想要脑子」**（小红书号：4293995995）并加入 **「大脑俱乐部」** 群聊，在群公告中查看最新访问口令。\n\n### 运行依赖（EEGLAB 官方下载）\n- 需本机安装 MATLAB（R2021a+）与 EEGLAB（2021.0+）：\n  - EEGLAB 官方下载页：https://sccn.ucsd.edu/eeglab/download.php\n  - EEGLAB GitHub 官方发布页：https://github.com/sccn/eeglab/releases\n\n\u003e 版权声明：Copyright © 2026 babynopeace (PreEEG). All Rights Reserved. 本软件为闭源专有软件，未经书面授权禁止反编译、二次开发或再分发。",
+    "published_at":  "2026-12-16",
+    "html_url":  "https://github.com/babynopeace/PreEEG/releases/tag/v1.0.03",
+    "asset_name":  "PreEEG_v1.0.03_Win64_Portable.zip",
+    "asset_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.0.03/PreEEG_v1.0.03_Win64_Portable.zip",
+    "asset_size":  105108479,
+    "sha256_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.0.03/PreEEG_v1.0.03_Win64_Portable.zip.sha256"
+}
