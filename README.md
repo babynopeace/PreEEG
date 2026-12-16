@@ -1,8 +1,29 @@
 # PreEEG v1.0.02
 
-**PreEEG** 是一款面向科研与临床脑电团队的 Windows 桌面端脑电预处理应用。软件采用现代化浅色极简界面，底层严格调用学术界权威的 **MATLAB + EEGLAB** 引擎执行信号处理，提供**多格式导入、14 套内置标准电极定位帽、10 环节可视化可配置处理流程、每环节独立 `.set` 导出、多进程并行批处理队列、以及交互式质控中心（PSD 功率谱对比 + EEGLAB 风格 2D ICA 脑地形图 + ICLabel 7 类成分概率）**。
+> 面向科研与临床脑电团队的 **Windows 桌面端脑电批处理、可视化与质控软件**  
+> 底层严格调用学术界权威 **MATLAB + EEGLAB** 引擎 · 零 Python 环境依赖 · 解压即用
 
-本交付包已内置全部桌面运行时环境（Python、Qt 界面、NumPy/SciPy/h5py、VC++ 运行库、MATLAB 并行引擎脚本及 14 套标准电极定位文件），**客户电脑无需安装 Python 或配置任何第三方环境，只需安装 MATLAB 与 EEGLAB 即可开箱即用**。
+**PreEEG** 融合了现代化浅色极简交互与 EEGLAB 权威信号处理内核，提供**11 种主流脑电格式导入、14 套内置标准电极定位帽、10 环节可视化可配置处理流程（每步支持独立 `.set` 导出）、多进程常驻并行批处理队列、对齐 EEGLAB `eegplot`/`spectopo` 的全局波形与功率谱查看器，以及免 MATLAB 秒开的 ICA 2D 脑地形图与 ICLabel 质控中心**。
+
+---
+
+## 界面实拍预览
+
+| 10 环节可视化处理流程（每步独立 `.set` 导出） | EEGLAB `eegplot` 风格多导联脑电波形 |
+| :---: | :---: |
+| ![处理流程](docs/screenshots/01_pipeline_workflow.png) | ![脑电波形](docs/screenshots/02_waveform_eegplot.png) |
+| **EEGLAB `spectopo` 功率谱与频段脑地形图** | **ICA 2D 脑地形图与 ICLabel 科研质控中心** |
+| ![功率谱与频段地形图](docs/screenshots/03_psd_spectopo.png) | ![ICA 质控中心](docs/screenshots/04_qc_ica_topomaps.png) |
+
+---
+
+## 获取方式与访问口令
+
+1. 前往本仓库右侧 [**Releases**](https://github.com/babynopeace/PreEEG/releases) 页面下载最新绿色便携包 `PreEEG_v1.0.02_Win64_Portable.zip`；
+2. 解压至任意无特殊符号的目录（如 `D:\PreEEG\`），双击 **`PreEEG.exe`** 启动；
+3. **首次在本机启动需输入官方交流群公告中的「访问口令」以解锁全部功能**（验证通过后本机自动记住授权状态，后续启动无需重复输入）；
+   - **口令获取方式**：关注小红书官方账号并加入 **PreEEG 脑电科研交流群**，在群公告中查看最新访问口令；
+   - **内含真实示例数据**：解压目录 `examples\` 中已附带 5 被试批量数据、7 种主流格式示例及已含 ICA 的 `.set` 文件，解锁后即可立即体验。
 
 ---
 
