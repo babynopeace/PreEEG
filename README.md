@@ -343,8 +343,8 @@ PreEEG 支持应用内一键检查并升级至官方最新正式版：
 
 ## 8. 常见问题排查（FAQ）
 
-1. **点击「验证 MATLAB 启动」提示缺少插件（如 `clean_rawdata` 或 `ICLabel`）怎么办？**
-   - 打开 MATLAB，运行 `eeglab`，在 EEGLAB 菜单栏点击 `File -> Manage EEGLAB extensions`，搜索并安装 `biosig`、`firfilt`、`clean_rawdata`、`ICLabel`（以及按需安装 `bva-io`、`neuroscanio`、`xdfimport`），安装完毕后在 PreEEG 点击「验证 MATLAB 启动」即可。
+1. **软件提示缺少插件（如 `biosig`、`clean_rawdata` 或 `ICLabel`）怎么办？**
+   - 直接点击「1 · 环境与预检」环境卡片中的蓝色 **「一键下载全部插件」** 按钮即可自动从 EEGLAB 官方源下载并安装至 `eeglab\plugins\` 目录（必需核心插件强制勾选，选装格式插件默认全选），安装完成后自动刷新为绿色就绪状态，无需手动打开 MATLAB 安装。
 2. **为什么只导入 `.set` 文件时，PSD 图没有「清洗前」虚线对比？**
    - 单个 `.set` 文件本身仅包含其保存时刻的信号数据，不包含原始未清洗信号，因此软件只展示该文件当前的真实平均功率谱密度；只有在 PreEEG 内运行完整预处理流程并生成 `*_qc.json` 后，才会同时记录并对比「清洗前（滤波后）」与「清洗后（ASR+CAR+ICA）」两条功率谱曲线。
 3. **并行 Worker 应该设多少比较合适？**
