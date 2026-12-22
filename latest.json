@@ -1,12 +1,12 @@
 {
-    "version":  "1.0.06",
-    "tag_name":  "v1.0.06",
-    "title":  "PreEEG v1.0.06",
-    "notes":  "修复多处数据安全与可复现性问题：自定义 .set 输入改为精确匹配避免跨被试混用；中文与重名文件输出自动消歧；事件表改为精确匹配避免串用；统一覆盖保护检查与实际保存路径；导出 MATLAB 脚本复用同一处理引擎并完整支持外部事件表与区间提取；修正 ICA 降秩、预检参数同步、Worker 失败任务统计、.fdt 完整性校验；修复内嵌数据 .set 及子目录/绝对路径 .fdt 读取；补充回归测试。",
-    "published_at":  "2026-12-17",
-    "html_url":  "https://github.com/babynopeace/PreEEG/releases/tag/v1.0.06",
-    "asset_name":  "PreEEG_v1.0.06_Win64_Portable.zip",
-    "asset_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.0.06/PreEEG_v1.0.06_Win64_Portable.zip",
-    "asset_size":  105116094,
-    "sha256_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.0.06/PreEEG_v1.0.06_Win64_Portable.zip.sha256"
+    "version":  "1.1.0",
+    "tag_name":  "v1.1.0",
+    "title":  "PreEEG v1.1.0",
+    "notes":  "PreEEG v1.1.0 正式发布：\n- 升级/移动目录保留激活状态（自动迁移至用户本地状态目录）\n- 优化「跳过已存在」预检提示：合并重复文案、顶部提醒条、支持勾选后确认覆盖重跑（不改全局默认策略），切换策略自动刷新\n- 修复预检表格「警告」标签错位遮挡勾选框的界面问题\n- 大批量（50–60+）队列体验优化：停止时区分「已中止」与「失败」、独立 KPI 与一键重试/继续未完成、新增状态筛选与自动跟随运行项、滚动区防压缩\n- 后台自动刷新环境时卡片显示通俗提示「自动整理中」，保证连续运行不出错\n- QC 报告版本号改为自动同步，补充全部回归测试（39 项通过）",
+    "published_at":  "2026-12-22",
+    "html_url":  "https://github.com/babynopeace/PreEEG/releases/tag/v1.1.0",
+    "asset_name":  "PreEEG_v1.1.0_Win64_Portable.zip",
+    "asset_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.1.0/PreEEG_v1.1.0_Win64_Portable.zip",
+    "asset_size":  105124185,
+    "sha256_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.1.0/PreEEG_v1.1.0_Win64_Portable.zip.sha256"
 }
