@@ -2,24 +2,61 @@ PreEEG Proprietary Software License (All Rights Reserved)
 Copyright (c) 2026 babynopeace (PreEEG). All Rights Reserved.
 
 1. Ownership & Intellectual Property
-   PreEEG (including all executable binaries, compiled modules, user interface designs,
-   icons, documentation, and bundled engine components) is proprietary software owned
-   exclusively by the copyright holder.
+   PreEEG (including its proprietary executable launcher, compiled application
+   modules, user interface designs, icons, documentation, and PreEEG engine
+   scripts/P-code) is proprietary software owned exclusively by the copyright
+   holder. Third-party open-source runtime libraries bundled with PreEEG are
+   NOT claimed as proprietary property of the copyright holder and remain
+   licensed under their respective upstream licenses (see Section 5 below and
+   THIRD_PARTY_NOTICES.md).
 
 2. Permitted Use
-   End users are granted a limited, non-exclusive, non-transferable right to download
-   and run the official PreEEG executable releases for scientific research and personal
-   or institutional EEG data preprocessing.
+   End users are granted a limited, non-exclusive, non-transferable right to
+   download and run official PreEEG executable releases for non-clinical
+   scientific research and personal or institutional EEG data preprocessing.
+   PreEEG is a research support tool, NOT a medical device, and is not intended
+   for clinical diagnosis, monitoring, or treatment.
 
-3. Restrictions
-   Without prior written authorization from the copyright holder, you may NOT:
-   - Decompile, disassemble, reverse engineer, or attempt to extract source code from
-     any executable, bytecode, or P-code component of PreEEG;
-   - Modify, adapt, create derivative works from, or conduct secondary development
-     based on PreEEG;
-   - Redistribute, resell, sublicense, or repackage PreEEG as your own software or service.
+3. Restrictions (Subject to Section 5 LGPLv3 Exception)
+   Except as expressly permitted by applicable law or by Section 5 below for
+   third-party LGPL-licensed libraries, you may NOT, without prior written
+   authorization from the copyright holder:
+   - Decompile, disassemble, reverse engineer, or attempt to extract source code
+     from any proprietary component of PreEEG (including PreEEG bytecode or
+     P-code);
+   - Modify, adapt, create derivative works from, or conduct secondary
+     development based on proprietary components of PreEEG;
+   - Redistribute, resell, sublicense, or repackage PreEEG as your own software
+     or service.
 
-4. Third-Party Components & Example Datasets
-   Bundled open-source runtime libraries and public example EEG datasets located in
-   the `examples/` directory remain subject to their respective original licenses and
-   citations as documented in README.md.
+4. User-Provided External Software (MATLAB & EEGLAB)
+   PreEEG does NOT include, bundle, sell, or grant any license for MathWorks
+   MATLAB, EEGLAB, or EEGLAB plugins. End users must obtain and comply with
+   their own valid licenses for MATLAB, EEGLAB, and any third-party plugins
+   installed locally on their computer.
+
+5. Third-Party Open-Source Components & LGPLv3 Exception
+   PreEEG dynamically links against unmodified open-source libraries including
+   PySide6-Essentials, shiboken6, and Qt 6 (Core, Gui, Widgets), which are
+   licensed under the GNU Lesser General Public License v3.0 (LGPL-3.0).
+
+   Notwithstanding Section 3 above, NOTHING in this License restricts or
+   prohibits any rights granted to you under the LGPL-3.0 (and the GPL-3.0
+   provisions incorporated therein by reference) with respect to those
+   LGPL-covered libraries, including the right to:
+   - Modify the LGPL-covered libraries (PySide6 / shiboken6 / Qt) for your own
+     use;
+   - Replace the dynamically linked library files inside the `_internal/`
+     directory of the PreEEG distribution with modified or compatible versions;
+   - Reverse engineer or debug solely to the extent necessary to modify such
+     LGPL-covered libraries and debug those modifications.
+
+   Full license texts, copyright notices, corresponding source code locations,
+   and library replacement instructions are provided in `THIRD_PARTY_NOTICES.md`
+   and the `licenses/` directory shipped alongside PreEEG.
+
+6. Example Datasets & Channel Locations
+   Public example EEG datasets located in `examples/` and standard electrode
+   coordinate templates remain subject to their respective original licenses,
+   terms, and academic citations as documented in `README.md` and
+   `THIRD_PARTY_NOTICES.md`.
