@@ -1,12 +1,12 @@
 {
-    "version":  "1.1.0",
-    "tag_name":  "v1.1.0",
-    "title":  "PreEEG v1.1.0",
-    "notes":  "PreEEG v1.1.0 正式发布：\n- 并行批处理队列页新增右侧滚动滑块与表格/日志分隔条防折叠，小屏幕下也可顺滑上下滑动查看全部任务和日志（拖动中间分隔条可自由调节高度）\n- 升级/移动目录保留激活状态（自动迁移至用户本地状态目录，无需重复输入口令）\n- 优化「跳过已存在」预检提示：合并重复文案、顶部提醒条、支持勾选后确认覆盖重跑（不改全局默认策略），切换策略自动刷新\n- 修复预检表格「警告」标签错位遮挡勾选框的界面问题\n- 大批量（50–60+）队列体验优化：停止时区分「已中止」与「失败」、独立 KPI 与一键重试/继续未完成、新增状态筛选与自动跟随运行项\n- 后台自动刷新环境时卡片显示通俗提示「自动整理中」，保证连续运行不出错\n- QC 报告版本号改为自动同步，补充全部回归测试（39 项通过）",
-    "published_at":  "2026-12-22",
-    "html_url":  "https://github.com/babynopeace/PreEEG/releases/tag/v1.1.0",
-    "asset_name":  "PreEEG_v1.1.0_Win64_Portable.zip",
-    "asset_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.1.0/PreEEG_v1.1.0_Win64_Portable.zip",
-    "asset_size":  105124185,
-    "sha256_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.1.0/PreEEG_v1.1.0_Win64_Portable.zip.sha256"
+    "version":  "1.1.1",
+    "tag_name":  "v1.1.1",
+    "title":  "PreEEG v1.1.1",
+    "notes":  "PreEEG v1.1.1 安全与准确性重要修复：\n- [P0] 修复重命名 .set 但内部仍引用原 .fdt（及 BrainVision .vhdr 配套文件）时在允许覆盖模式下可能覆盖原始波形的严重风险；Python 预检与 MATLAB 引擎双层直读磁盘原始字段并强制拦截冲突。\n- [P0] 修复外部事件表（如内置 BIDS S001R01_events.tsv）列顺序与默认值不一致时静默写入错误时间与零时长的问题：默认开启表头自动识别，手动列映射新增表头冲突拦截与时长数值校验，预检页新增「事件时间轴预览」弹窗。\n- [P0] 修复覆盖重跑失败后 QC 仍显示历史成功/通过的问题：引入批次 ID 与独立快照（_preeeg_runs/），QC 质控中心新增批次下拉切换，严格区分成功/失败/已中止并完整保留历史记录。\n- [P1] 修复重采样后采样点索引事件发生偏移的问题：新增「参考采样率（原始采集 vs 当前/目标）」与「采样点起始编号（从 1 开始 / 从 0 开始）」显式选项，并同步修正持续时长换算。\n- 回归测试从 39 项扩充至 47 项（全部通过），并完成 MATLAB R2024b + EEGLAB 2025.0.0 真实端到端复验。",
+    "published_at":  "2026-12-25",
+    "html_url":  "https://github.com/babynopeace/PreEEG/releases/tag/v1.1.1",
+    "asset_name":  "PreEEG_v1.1.1_Win64_Portable.zip",
+    "asset_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.1.1/PreEEG_v1.1.1_Win64_Portable.zip",
+    "asset_size":  105149227,
+    "sha256_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.1.1/PreEEG_v1.1.1_Win64_Portable.zip.sha256"
 }
