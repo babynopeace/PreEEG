@@ -1,12 +1,12 @@
 {
-    "version":  "1.1.1",
-    "tag_name":  "v1.1.1",
-    "title":  "PreEEG v1.1.1",
-    "notes":  "修复已知 bug，提升稳定性与可靠性。",
-    "published_at":  "2026-12-25",
-    "html_url":  "https://github.com/babynopeace/PreEEG/releases/tag/v1.1.1",
-    "asset_name":  "PreEEG_v1.1.1_Win64_Portable.zip",
-    "asset_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.1.1/PreEEG_v1.1.1_Win64_Portable.zip",
-    "asset_size":  105149227,
-    "sha256_url":  "https://github.com/babynopeace/PreEEG/releases/download/v1.1.1/PreEEG_v1.1.1_Win64_Portable.zip.sha256"
+    "version":  "2.0.0",
+    "tag_name":  "v2.0.0",
+    "title":  "PreEEG v2.0.0",
+    "notes":  "PreEEG v2.0.0 已正式上线！免费开放供大家使用，仅限非临床科研与学习（非医疗器械），禁止商用或倒卖。",
+    "published_at":  "2026-12-28",
+    "html_url":  "https://github.com/babynopeace/PreEEG/releases/tag/v2.0.0",
+    "asset_name":  "PreEEG_v2.0.0_Win64_Portable.zip",
+    "asset_url":  "https://github.com/babynopeace/PreEEG/releases/download/v2.0.0/PreEEG_v2.0.0_Win64_Portable.zip",
+    "asset_size":  105208820,
+    "sha256_url":  "https://github.com/babynopeace/PreEEG/releases/download/v2.0.0/PreEEG_v2.0.0_Win64_Portable.zip.sha256"
 }

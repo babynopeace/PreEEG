@@ -12,10 +12,12 @@ Copyright (c) 2026 babynopeace (PreEEG). All Rights Reserved.
 
 2. Permitted Use
    End users are granted a limited, non-exclusive, non-transferable right to
-   download and run official PreEEG executable releases for non-clinical
-   scientific research and personal or institutional EEG data preprocessing.
-   PreEEG is a research support tool, NOT a medical device, and is not intended
-   for clinical diagnosis, monitoring, or treatment.
+   download and run official PreEEG executable releases solely for non-clinical
+   scientific research and learning purposes (EEG data preprocessing).
+   PreEEG is a research and learning support tool, NOT a medical device, and is
+   not intended for clinical diagnosis, monitoring, or treatment. Commercial
+   use and resale are strictly prohibited without prior written authorization
+   from the copyright holder.
 
 3. Restrictions (Subject to Section 5 LGPLv3 Exception)
    Except as expressly permitted by applicable law or by Section 5 below for

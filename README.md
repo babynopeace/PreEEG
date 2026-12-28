@@ -1,7 +1,8 @@
-# PreEEG v1.1.1
+# PreEEG v2.0.0
 
-> 面向科研与临床脑电团队的 **Windows 桌面端脑电批处理、可视化与质控软件**  
-> 底层严格调用学术界权威 **MATLAB + EEGLAB** 引擎 · 零 Python 环境依赖 · 解压即用
+> 面向科研与学习场景的 **Windows 桌面端脑电批处理、可视化与质控软件**  
+> 底层严格调用学术界权威 **MATLAB + EEGLAB** 引擎 · 零 Python 环境依赖 · 解压即用  
+> **使用声明**：**仅限非临床科研与学习（非医疗器械），禁止商用或倒卖**。
 
 **PreEEG** 融合了现代化浅色极简交互与 EEGLAB 权威信号处理内核，提供**11 种主流脑电格式导入、14 套内置标准电极定位帽、10 环节可视化可配置处理流程（每步支持独立 `.set` 导出）、多进程常驻并行批处理队列、对齐 EEGLAB `eegplot`/`spectopo` 的全局波形与功率谱查看器，以及免 MATLAB 秒开的 ICA 2D 脑地形图与 ICLabel 质控中心**。
 
@@ -19,7 +20,7 @@
 
 ## 获取方式与访问口令
 
-1. **下载 PreEEG**：前往本仓库右侧 [**Releases**](https://github.com/babynopeace/PreEEG/releases) 页面下载最新绿色便携包 `PreEEG_v1.1.1_Win64_Portable.zip`；
+1. **下载 PreEEG**：前往本仓库右侧 [**Releases**](https://github.com/babynopeace/PreEEG/releases) 页面下载最新绿色便携包 `PreEEG_v2.0.0_Win64_Portable.zip`；
 2. **准备 EEGLAB（如尚未安装）**：本软件需调用本机 MATLAB（R2021a+）与 EEGLAB（2021.0+），可前往以下官方渠道免费下载 EEGLAB：
    - **EEGLAB 官方下载页**：https://sccn.ucsd.edu/eeglab/download.php
    - **EEGLAB GitHub 官方发布页（推荐直下）**：https://github.com/sccn/eeglab/releases
@@ -71,7 +72,7 @@
 
 本软件为**绿色便携免安装版**，解压即用：
 
-1. 将交付压缩包 `PreEEG_v1.1.1_Win64_Portable.zip` 解压至任意无特殊符号的目录（如 `D:\PreEEG\`）；
+1. 将交付压缩包 `PreEEG_v2.0.0_Win64_Portable.zip` 解压至任意无特殊符号的目录（如 `D:\PreEEG\`）；
 2. 双击目录内的 **`PreEEG.exe`** 启动软件；
 3. 配套真实示例数据集位于同级目录的 **`examples\`** 文件夹中，可直接用于快速体验。
 
@@ -361,6 +362,7 @@ PreEEG 支持应用内一键检查并升级至官方最新正式版：
 Copyright © 2026 **PreEEG**（babynopeace）. All Rights Reserved.
 
 - 本软件为**闭源专有软件**，受著作权法与相关知识产权法律保护；
-- 最终用户仅获授权下载并运行官方发布的二进制可执行程序用于科研与脑电数据预处理；
+- **仅限非临床科研与学习（非医疗器械），禁止商用或倒卖**；
+- 最终用户仅获授权下载并运行官方发布的二进制可执行程序用于非临床科研与学习用途的脑电数据预处理；
 - **未经版权方书面授权，严禁对本软件进行反编译、逆向工程、提取源码、二次开发、修改或商业再分发**；
 - 随附公开示例数据集（`examples/`）及第三方基础运行库分别遵循各自原始许可协议（详见第 6 节）。详情请参阅同目录 `LICENSE` 文件。
